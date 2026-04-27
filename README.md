@@ -73,16 +73,16 @@ Defender	0
 ## 📸 Screenshots
 
 ### 🏠 Tela Inicial
-![Tela Inicial](screenshots/inicial.png)
+![Tela Inicial](assets/screenshots/inicial.png)
 
 ### 🎮 Seleção de Personagem
-![Seleção](screenshots/selecao.png)
+![Seleção](assets/screenshots/selecao.png)
 
 ### ⚔️ Gameplay
-![Jogo 1](screenshots/jogo1.png)
-![Jogo 2](screenshots/jogo2.png)
-![Jogo 3](screenshots/jogo3.png)
-![Jogo 4](screenshots/jogo4.png)
+![Jogo 1](assets/screenshots/jogo1.png)
+![Jogo 2](assets/screenshots/jogo2.png)
+![Jogo 3](assets/screenshots/jogo3.png)
+![Jogo 4](assets/screenshots/jogo4.png)
 
 ---
 
