@@ -84,7 +84,7 @@ Defender	0
 ![Jogo 3](assets/screenshots/jogo3.png)
 ![Jogo 4](assets/screenshots/jogo4.png)
 
----
+--
 
 📚 Aprendizados
 
